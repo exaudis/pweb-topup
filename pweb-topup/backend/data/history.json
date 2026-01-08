@@ -1,0 +1,128 @@
+[
+    {
+        "id": 1764762131084,
+        "date": "03\/12\/2025, 18.42.11",
+        "items": [
+            {
+                "game": "PUBG Mobile",
+                "amount": 180,
+                "price": 70000
+            }
+        ],
+        "userId": "qsqsqs",
+        "method": "OVO",
+        "status": "completed"
+    },
+    {
+        "id": 1764762307764,
+        "date": "03\/12\/2025, 18.45.07",
+        "items": [
+            {
+                "game": "PUBG Mobile",
+                "amount": 180,
+                "price": 70000
+            }
+        ],
+        "userId": "wqdqwd",
+        "method": "OVO",
+        "status": "completed"
+    },
+    {
+        "id": 1764762573005,
+        "date": "03\/12\/2025, 18.49.33",
+        "items": [
+            {
+                "game": "PUBG Mobile",
+                "amount": 1500,
+                "price": 500000
+            }
+        ],
+        "userId": "qsqsqs",
+        "method": "Gopay",
+        "status": "completed"
+    },
+    {
+        "id": 1764762854948,
+        "date": "03\/12\/2025, 18.54.14",
+        "items": [
+            {
+                "game": "Free Fire",
+                "amount": 100,
+                "price": 15000
+            }
+        ],
+        "userId": "dsa",
+        "method": "OVO",
+        "status": "completed"
+    },
+    {
+        "id": 1764762949471,
+        "date": "03\/12\/2025, 18.55.49",
+        "items": [
+            {
+                "game": "Free Fire",
+                "amount": 100,
+                "price": 15000
+            }
+        ],
+        "userId": "QSQSQS",
+        "method": "Gopay",
+        "status": "completed"
+    },
+    {
+        "id": 1764764580213,
+        "date": "03\/12\/2025, 19.23.00",
+        "items": [
+            {
+                "game": "Free Fire",
+                "amount": 100,
+                "price": 15000
+            }
+        ],
+        "userId": "221312333",
+        "method": "Dana",
+        "status": "completed"
+    },
+    {
+        "id": 1764765986168,
+        "date": "03\/12\/2025, 19.46.26",
+        "items": [
+            {
+                "game": "Mobile Legends",
+                "amount": 28,
+                "price": 7000
+            }
+        ],
+        "userId": "dsasaddsasadsdasadsa",
+        "method": "OVO",
+        "status": "completed"
+    },
+    {
+        "id": 1764767338604,
+        "date": "03\/12\/2025, 20.08.58",
+        "items": [
+            {
+                "game": "PUBG Mobile",
+                "amount": 600,
+                "price": 230000
+            }
+        ],
+        "userId": "123213312",
+        "method": "Dana",
+        "status": "canceled"
+    },
+    {
+        "id": 1764821893025,
+        "date": "04\/12\/2025, 11.18.13",
+        "items": [
+            {
+                "game": "PUBG Mobile",
+                "amount": 180,
+                "price": 70000
+            }
+        ],
+        "userId": "qswsd",
+        "method": "Dana",
+        "status": "canceled"
+    }
+]
